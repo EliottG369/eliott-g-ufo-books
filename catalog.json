@@ -232,5 +232,18 @@
     "amazon_url": "https://www.amazon.com/dp/B0HWFNHBM7",
     "zenodo_doi": "10.5281/zenodo.25392079",
     "cover_file": "covers/B0HWFNHBM7-cover.jpg"
+  },
+  {
+    "title": "Planet X: Nibiru: The Planet of the Crossing",
+    "author": "Eliott G",
+    "format": "ebook",
+    "asin": "B0HTKBTWSG",
+    "isbn": "",
+    "pages": "230",
+    "year": "2026",
+    "language": "English",
+    "amazon_url": "https://www.amazon.com/dp/B0HTKBTWSG",
+    "zenodo_doi": "10.5281/zenodo.25579846",
+    "cover_file": "covers/B0HTKBTWSG-cover.jpg"
   }
 ]

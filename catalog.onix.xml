@@ -726,4 +726,44 @@
       </PublishingDate>
     </PublishingDetail>
   </Product>
+  <Product>
+    <RecordReference>B0HTKBTWSG</RecordReference>
+    <NotificationType>03</NotificationType>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDValue>B0HTKBTWSG</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>ED</ProductForm>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>Planet X: Nibiru: The Planet of the Crossing</TitleText>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Eliott G</PersonName>
+      </Contributor>
+      <LanguageCode>eng</LanguageCode>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>230</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+    </DescriptiveDetail>
+    <PublishingDetail>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherName>Independently published</PublisherName>
+      </Publisher>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date>2026</Date>
+      </PublishingDate>
+    </PublishingDetail>
+  </Product>
 </ONIXMessage>

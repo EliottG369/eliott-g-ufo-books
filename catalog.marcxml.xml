@@ -459,4 +459,28 @@
       <subfield code="2">doi</subfield>
     </datafield>
   </record>
+  <record>
+    <leader>00000nam a2200000 a 4500</leader>
+    <controlfield tag="001">B0HTKBTWSG</controlfield>
+    <datafield tag="100" ind1="1" ind2=" ">
+      <subfield code="a">Eliott G</subfield>
+    </datafield>
+    <datafield tag="245" ind1="1" ind2="0">
+      <subfield code="a">Planet X: Nibiru: The Planet of the Crossing</subfield>
+    </datafield>
+    <datafield tag="264" ind1=" " ind2="1">
+      <subfield code="b">Independently published</subfield>
+      <subfield code="c">2026</subfield>
+    </datafield>
+    <datafield tag="300" ind1=" " ind2=" ">
+      <subfield code="a">230 pages</subfield>
+    </datafield>
+    <datafield tag="856" ind1="4" ind2="0">
+      <subfield code="u">https://www.amazon.com/dp/B0HTKBTWSG</subfield>
+    </datafield>
+    <datafield tag="024" ind1="7" ind2=" ">
+      <subfield code="a">10.5281/zenodo.25579846</subfield>
+      <subfield code="2">doi</subfield>
+    </datafield>
+  </record>
 </collection>
