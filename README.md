@@ -1,5 +1,7 @@
 # Eliott G UFO Books Bibliographic Catalog
 
+[Eliott G author page on Amazon](https://amazon.com/author/eliottg)
+
 This repository holds bibliographic metadata for nineteen book products by Eliott G. The products are nine titles in ebook and paperback format, plus the Planet X ebook. Each record gives the title, author, format, ASIN, ISBN where the edition has one, page count, year, language, Amazon address, Zenodo DOI, and cover file name.
 
 ## Files
