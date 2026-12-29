@@ -1,20 +1,18 @@
 # Eliott G UFO Books Bibliographic Catalog
 
-[Eliott G author page on Amazon](https://amazon.com/author/eliottg)
-
-This repository holds bibliographic metadata for nineteen book products by Eliott G. The products are nine titles in ebook and paperback format, plus the Planet X ebook. Each record gives the title, author, format, ASIN, ISBN where the edition has one, page count, year, language, Amazon address, Zenodo DOI, and cover file name.
+This repository holds bibliographic metadata for twenty book products by Eliott G. The products are ten titles in ebook and paperback format. Each record gives the title, author, format, ASIN, ISBN where the edition has one, page count, year, language, Amazon address, Zenodo DOI, and cover file name.
 
 ## Files
 
 - catalog.csv holds one row per product.
 - catalog.json holds the same records as a JSON array.
 - catalog.jsonl holds one JSON record per line.
-- catalog.bib holds nineteen BibTeX entries.
-- catalog.ris holds nineteen RIS records.
-- catalog.onix.xml holds nineteen ONIX 3.0 product records in short form.
-- catalog.marcxml.xml holds nineteen MARCXML records.
+- catalog.bib holds twenty BibTeX entries.
+- catalog.ris holds twenty RIS records.
+- catalog.onix.xml holds twenty ONIX 3.0 product records in short form.
+- catalog.marcxml.xml holds twenty MARCXML records.
 - generate_catalog.py reads catalog.csv and writes the JSON, JSON Lines, BibTeX, RIS, ONIX, and MARCXML files.
-- covers holds nineteen cover images named by ASIN.
+- covers holds twenty cover images named by ASIN.
 
 ## Titles
 
