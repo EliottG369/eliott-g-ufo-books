@@ -1,18 +1,18 @@
 # Eliott G UFO Books Bibliographic Catalog
 
-This repository holds bibliographic metadata for twenty book products by Eliott G. The products are ten titles in ebook and paperback format. Each record gives the title, author, format, ASIN, ISBN where the edition has one, page count, year, language, Amazon address, Zenodo DOI, and cover file name.
+This repository holds bibliographic metadata for twenty-two book products by Eliott G. The products are eleven titles in ebook and paperback format. Each record gives the title, author, format, ASIN, ISBN where the edition has one, page count, year, language, Amazon address, Zenodo DOI, and cover file name.
 
 ## Files
 
 - catalog.csv holds one row per product.
 - catalog.json holds the same records as a JSON array.
 - catalog.jsonl holds one JSON record per line.
-- catalog.bib holds twenty BibTeX entries.
-- catalog.ris holds twenty RIS records.
-- catalog.onix.xml holds twenty ONIX 3.0 product records in short form.
-- catalog.marcxml.xml holds twenty MARCXML records.
+- catalog.bib holds twenty-two BibTeX entries.
+- catalog.ris holds twenty-two RIS records.
+- catalog.onix.xml holds twenty-two ONIX 3.0 product records in short form.
+- catalog.marcxml.xml holds twenty-two MARCXML records.
 - generate_catalog.py reads catalog.csv and writes the JSON, JSON Lines, BibTeX, RIS, ONIX, and MARCXML files.
-- covers holds twenty cover images named by ASIN.
+- covers holds twenty-one cover images named by ASIN.
 
 ## Titles
 
@@ -26,6 +26,7 @@ This repository holds bibliographic metadata for twenty book products by Eliott 
 8. Anomalies on Mars: Unexplained Objects on the Martian Surface
 9. UFO Abductions: Documented Accounts of Close Encounters
 10. Planet X: Nibiru: The Planet of the Crossing
+11. Soviet UFOs: Sightings From Mir, Salyut, and the Russian Stations
 
 ## Use
 
