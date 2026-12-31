@@ -259,4 +259,31 @@
     "zenodo_doi": "10.5281/zenodo.25758224",
     "cover_file": "covers/B0HY4FP5MH-cover.jpg"
   }
+,
+  {
+    "title": "Soviet UFOs: Sightings From Mir, Salyut, and the Russian Stations",
+    "author": "Eliott G",
+    "format": "ebook",
+    "asin": "B0HYGB49C5",
+    "isbn": "",
+    "pages": "255",
+    "year": "2026",
+    "language": "English",
+    "amazon_url": "https://www.amazon.com/dp/B0HYGB49C5",
+    "zenodo_doi": "",
+    "cover_file": "covers/B0HYHXQWJS-cover.jpg"
+  },
+  {
+    "title": "Soviet UFOs: Sightings From Mir, Salyut, and the Russian Stations",
+    "author": "Eliott G",
+    "format": "paperback",
+    "asin": "B0HYHXQWJS",
+    "isbn": "9798159186799",
+    "pages": "255",
+    "year": "2026",
+    "language": "English",
+    "amazon_url": "https://www.amazon.com/dp/B0HYHXQWJS",
+    "zenodo_doi": "",
+    "cover_file": "covers/B0HYHXQWJS-cover.jpg"
+  }
 ]
