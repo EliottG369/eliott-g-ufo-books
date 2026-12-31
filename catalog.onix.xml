@@ -806,4 +806,84 @@
       </PublishingDate>
     </PublishingDetail>
   </Product>
+  <Product>
+    <RecordReference>B0HYGB49C5</RecordReference>
+    <NotificationType>03</NotificationType>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDValue>B0HYGB49C5</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>ED</ProductForm>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>Soviet UFOs: Sightings From Mir, Salyut, and the Russian Stations</TitleText>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Eliott G</PersonName>
+      </Contributor>
+      <LanguageCode>eng</LanguageCode>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>255</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+    </DescriptiveDetail>
+    <PublishingDetail>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherName>Independently published</PublisherName>
+      </Publisher>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date>2026</Date>
+      </PublishingDate>
+    </PublishingDetail>
+  </Product>
+  <Product>
+    <RecordReference>B0HYHXQWJS</RecordReference>
+    <NotificationType>03</NotificationType>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9798159186799</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BC</ProductForm>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>Soviet UFOs: Sightings From Mir, Salyut, and the Russian Stations</TitleText>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Eliott G</PersonName>
+      </Contributor>
+      <LanguageCode>eng</LanguageCode>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>255</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+    </DescriptiveDetail>
+    <PublishingDetail>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherName>Independently published</PublisherName>
+      </Publisher>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date>2026</Date>
+      </PublishingDate>
+    </PublishingDetail>
+  </Product>
 </ONIXMessage>
